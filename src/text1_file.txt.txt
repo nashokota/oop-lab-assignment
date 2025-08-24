@@ -5,3 +5,7 @@ deposit
 withdraw
 
 checkbalance
+
+calculator 
+
+calculate interest 
